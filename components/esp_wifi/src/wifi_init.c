@@ -789,48 +789,48 @@ void *nan_dp_search_node(const uint8_t *p)
     return NULL;
 }
 
-void *nan_dp_get_ndl_by_bss(void *bss)
+__attribute__((weak)) void *nan_dp_get_ndl_by_bss(void *bss)
 {
     /* Do not remove, stub to overwrite weak link in Wi-Fi Lib */
     return NULL;
 }
 
-uint8_t *nan_dp_get_own_ndi(void)
+__attribute__((weak)) uint8_t *nan_dp_get_own_ndi(void)
 {
     /* Do not remove, stub to overwrite weak link in Wi-Fi Lib */
     return NULL;
 }
 
-esp_err_t nan_datapath_send_req(wifi_nan_datapath_req_t *req, uint8_t *ndp_id, uint8_t ipv6_identifier[8])
+__attribute__((weak)) esp_err_t nan_datapath_send_req(wifi_nan_datapath_req_t *req, uint8_t *ndp_id, uint8_t ipv6_identifier[8])
 {
     /* Do not remove, stub to overwrite weak link in Wi-Fi Lib */
     return ESP_OK;
 }
 
-esp_err_t nan_datapath_send_resp(wifi_nan_datapath_resp_t *resp, uint8_t ipv6_identifier[8])
+__attribute__((weak)) esp_err_t nan_datapath_send_resp(wifi_nan_datapath_resp_t *resp, uint8_t ipv6_identifier[8])
 {
     /* Do not remove, stub to overwrite weak link in Wi-Fi Lib */
     return ESP_OK;
 }
 
-esp_err_t nan_datapath_end(wifi_nan_datapath_end_req_t *req)
+__attribute__((weak)) esp_err_t nan_datapath_end(wifi_nan_datapath_end_req_t *req)
 {
     /* Do not remove, stub to overwrite weak link in Wi-Fi Lib */
     return ESP_OK;
 }
 
-void nan_tx_action_frame(void *eb) /* esf_buf * in the lib; opaque on the IDF side */
+__attribute__((weak)) void nan_tx_action_frame(void *eb) /* esf_buf * in the lib; opaque on the IDF side */
 {
     /* Do not remove, stub to overwrite weak link in Wi-Fi Lib */
 }
 
-uint8_t *nan_get_clust_id(void)
+__attribute__((weak)) uint8_t *nan_get_clust_id(void)
 {
     /* Do not remove, stub to overwrite weak link in Wi-Fi Lib */
     return NULL;
 }
 
-esp_err_t nan_get_config_local(wifi_nan_sync_config_t *nan_cfg)
+__attribute__((weak)) esp_err_t nan_get_config_local(wifi_nan_sync_config_t *nan_cfg)
 {
     /* Do not remove, stub to overwrite weak link in Wi-Fi Lib */
     if (nan_cfg) {
